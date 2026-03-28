@@ -9,6 +9,24 @@ The motivation behind the project stems from Zane's experience in the storage in
 
 The goals are to bring up the hardware system with the SSD, flash a buildroot image onto a microsd card, and implement our programs. For the socket server, Zane would like to implement a high-concurrency interface that supports many user operations in a queue, and look into implementing an elimination/shortcut path for a read-after-write at the same address for data contained in the write, without having to go to the SSD. For the performance path, we will seek to match some of the capabilities of fio, a mature tool with years of development.
 
+## User Command Usage
+* driveList -> Echoes number of drives detected or accessible by the system
+* driveFormat <args for format command> -> Echoes status of operation (failure or success)
+* namespaceList -> Echoes current namespaces on the drive
+* namespaceCreate <drive> <new_namespace_name> <address?> <length?> -> Echoes status of operation (failure or success)
+* namespaceDelete <namespace_name> -> Echoes status of operation (failure or success)
+* write <drive> <namespace> <address> -- optional args <path/to/input_file> <input_file_offset> <length_of_write>
+* read <drive> <namespace> <address> -- optional args <path/to/output_file> <output_file_offset> <length_of_read>
+* driveStatus <drive> -> Echoes drive state, temperature, util %, and more to user
+
+## Performance Command Usage
+* seqwrite <drive> <addr> -- optional args <lba_range> <duration_of_write> 
+* randwrite <drive> <addr> -- optional args <lba_range> <duration_of_write> 
+
+* seqread <drive> <addr> -- optional args <lba_range> <duration_of_read> 
+* randread <drive> <addr> -- optional args <lba_range> <duration_of_read> 
+
+
 # Target Build System
 We intend to use BuildRoot for this project.
 
