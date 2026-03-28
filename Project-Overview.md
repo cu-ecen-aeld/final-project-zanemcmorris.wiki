@@ -71,3 +71,4 @@ Socket server, software interfacing
 
 # Schedule Page
 TBD: Include link to shared schedule wiki page below.
+[GitHub Project](https://github.com/users/zanemcmorris/projects/1/views/1)
