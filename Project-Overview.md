@@ -41,11 +41,10 @@ BUILD ROOT SUPPORT : The Raspberry Pi 5 is supported in Buildroot via buildroot-
 # Open Source Projects Used
 [Linux NVME Driver](https://nvmexpress.org/drivers/linux-driver-information/)
 Maybe FIO directly for performance as an option
+[Buildroot Repository](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
 
 
 # Previously Discussed Content
-TBD: Mention any content covered in previous assignments, lectures, or book sections you plan to use with the project as a basis. For instance, if you plan to use the aesdsocket or aesdchar components either partially or completely.
-
 We will use the multithreaded aesdsocket application as a starting place for the command interpreter. This piece of software will then call into our translation layer for NVME and issue commands directly to the drive. No further development for device drivers should be needed.
 
 # New Content
@@ -71,5 +70,5 @@ Performance, hardware interfacing
 Socket server, software interfacing
 
 # Schedule Page
-TBD: Include link to shared schedule wiki page below.
+Included link to shared schedule wiki page below.
 [GitHub Project](https://github.com/users/zanemcmorris/projects/1/views/1)
