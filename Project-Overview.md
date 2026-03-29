@@ -37,7 +37,7 @@ We can boot from a Micro SD card (32GB) with our Linux Image. We will also look 
 
 We already have all the hardware in hand and will not need to borrow anything. 
 
-TBD : BUILD ROOT SUPPORT 
+BUILD ROOT SUPPORT : The Raspberry Pi 5 is supported in Buildroot via buildroot-2025.02, raspberrypi5_defconfig (https://dev.to/pfs/custom-linux-image-for-raspberry-pi-5-a-guide-with-buildroot-bp3)
 # Open Source Projects Used
 [Linux NVME Driver](https://nvmexpress.org/drivers/linux-driver-information/)
 Maybe FIO directly for performance as an option
@@ -52,14 +52,14 @@ We will use the multithreaded aesdsocket application as a starting place for the
 The new content will be learning how to interface with a block device (SSD) and how to use the Linux NVME driver to create a cool new application.
 
 # Shared Material
-N/A
+N/A - No part of this project would use other coursework or work from previous semesters.
 
 # Source Code Organization
 Buildroot Repository will be hosted at [[Shared AESD Wiki Repo](https://github.com/cu-ecen-aeld/final-project-zanemcmorris)]
 
 The threaded command interpreter code will be hosted in a repository at [[Zane's Private Repo](https://github.com/zanemcmorris/AESD_Final_Project)]
 
-The performance interface and code will be hosted in a repository at [[Likhita's Private Repo](https://github.com/cu-ecen-aeld/final-project-LJ0704)]
+The performance interface and code will be hosted in a repository at [[Likhita's Private Repo](https://github.com/LJ0704/aesd-final-project)]
 
 # Group Overview
 ## Team project members:
