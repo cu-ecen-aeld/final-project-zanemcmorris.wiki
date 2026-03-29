@@ -37,6 +37,7 @@ We can boot from a Micro SD card (32GB) with our Linux Image. We will also look 
 
 We already have all the hardware in hand and will not need to borrow anything. 
 
+TBD : BUILD ROOT SUPPORT 
 # Open Source Projects Used
 [Linux NVME Driver](https://nvmexpress.org/drivers/linux-driver-information/)
 Maybe FIO directly for performance as an option
