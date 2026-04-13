@@ -9,14 +9,16 @@ The motivation behind the project stems from Zane's experience in the storage in
 
 The goals are to bring up the hardware system with the SSD, flash a buildroot image onto a microsd card, and implement our programs. For the socket server, Zane would like to implement a high-concurrency interface that supports many user operations in a queue, and look into implementing an elimination/shortcut path for a read-after-write at the same address for data contained in the write, without having to go to the SSD. For the performance path, we will seek to match some of the capabilities of fio, a mature tool with years of development.
 
+NOTE 4/12/26: It has come to our attention that the consumer-grade drives in our systems only support a single namespace. Therefore, we will replicate the intended functionality of Namespaces with disk partitions. As such, the command names will change. The block diagram above will change in time as well.
+
 ## User Command Usage
 * `driveList` -> Echoes number of drives detected or accessible by the system
 * `driveFormat <args for format command>` -> Echoes status of operation (failure or success)
-* `namespaceList` -> Echoes current namespaces on the drive
-* `namespaceCreate <drive> <new_namespace_name> <address?> <length?>` -> Echoes status of operation (failure or success)
-* `namespaceDelete <namespace_name>` -> Echoes status of operation (failure or success)
-* `write <drive> <namespace> <address>` -- `optional args <path/to/input_file> <input_file_offset> <length_of_write>`
-* `read <drive> <namespace> <address>` -- `optional args <path/to/output_file> <output_file_offset> <length_of_read>`
+* `partitionList` -> Echoes current partitions on the drive
+* `partitionCreate <drive> <new_partition_name> <address?> <length?>` -> Echoes status of operation (failure or success)
+* `partitionDelete <partition_name>` -> Echoes status of operation (failure or success)
+* `write <drive> <partition> <address>` -- `optional args <path/to/input_file> <input_file_offset> <length_of_write>`
+* `read <drive> <partition> <address>` -- `optional args <path/to/output_file> <output_file_offset> <length_of_read>`
 * `driveStatus <drive>` -> Echoes drive state, temperature, util %, and more to user
 
 ## Performance Command Usage
@@ -42,7 +44,7 @@ BUILD ROOT SUPPORT : The Raspberry Pi 5 is supported in Buildroot via buildroot-
 [Linux NVME Driver](https://nvmexpress.org/drivers/linux-driver-information/)
 Maybe FIO directly for performance as an option
 [Buildroot Repository](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
-
+[libparted](https://git.savannah.gnu.org/git/parted.git/)
 
 # Previously Discussed Content
 We will use the multithreaded aesdsocket application as a starting place for the command interpreter. This piece of software will then call into our translation layer for NVME and issue commands directly to the drive. No further development for device drivers should be needed.
