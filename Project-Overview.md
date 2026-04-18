@@ -43,7 +43,9 @@ BUILD ROOT SUPPORT : The Raspberry Pi 5 is supported in Buildroot via buildroot-
 # Open Source Projects Used
 [Linux NVME Driver](https://nvmexpress.org/drivers/linux-driver-information/)
 Maybe FIO directly for performance as an option
+
 [Buildroot Repository](https://github.com/cu-ecen-aeld/buildroot-assignments-base/wiki/Raspberry-Pi-Hardware-Support)
+
 [libparted](https://git.savannah.gnu.org/git/parted.git/)
 
 # Previously Discussed Content
