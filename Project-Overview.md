@@ -1,7 +1,8 @@
 # NVME Command Server and Performance Tester Overview
 For this project, we will be implementing a program that can accept clients over TCP/IP that allows the user to do various operations on an SSD, including a built-in performance testing suite. The program will allow a user to do various simple operations on the NVME drive (SSD in our case) concurrently from many clients. When performance testing, other operations will be disallowed (unless otherwise specified, stretch goal?) to maintain the integrity of the performance results.
 
-![Project_Diagram](https://github.com/user-attachments/assets/2ea0e957-d580-4d4a-8a61-3eab3f687a3f)
+![Project_Diagram](Wiki_Files/Project_Diagram.jpg)
+
 
 The goal is to implement at least the commands listed above. We want to give the user the ability to read and write from arbitrary LBAs and namespaces, ideally without mounting the SSD as a filesystem. In addition to the basic commands, we want to implement a second suite of commands that allow us to test the performance of the drive/system in a manner similar to the existing flexible IO ([FIO](https://fio.readthedocs.io/en/latest/fio_doc.html)) tool.
 
