@@ -64,6 +64,9 @@ The threaded command interpreter code will be hosted in a repository at [[Zane's
 
 The performance interface and code will be hosted in a repository at [[Likhita's Private Repo](https://github.com/LJ0704/aesd-final-project)]
 
+#Future Work
+The performance test can be enhanced by adding advanced metrics such as IOPS (Input/Output Operations Per Second), latency measurement (average, minimum, maximum and queue depth analysis. Additionally, features like histogram for latency distribution and error rate tracking would be more suitable for production grade SSD benchmarking tool.
+
 # Group Overview
 ## Team project members:
 
