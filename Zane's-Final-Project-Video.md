@@ -2,7 +2,7 @@
 This page provides an overview of <studentname's> contribution to the AESD Final Project
 
 ## Video Outline
-See <TODO: insert link to video>
+See video [here](https://drive.google.com/file/d/1BpD8hFLLIHAbSpMeEqJ96prNKPxsRD4h/view?usp=drive_link)
 
 ## The video demonstrates:
 Set up the NVMe socket server
