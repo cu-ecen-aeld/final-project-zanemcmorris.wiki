@@ -1,7 +1,7 @@
 # NVME Command Server and Performance Tester Overview
 For this project, we will be implementing a program that can accept clients over TCP/IP that allows the user to do various operations on an SSD, including a built-in performance testing suite. The program will allow a user to do various simple operations on the NVME drive (SSD in our case) concurrently from many clients. When performance testing, other operations will be disallowed (unless otherwise specified, stretch goal?) to maintain the integrity of the performance results.
 
-<img width="636" height="361" alt="Project_Diagram" src="https://github.com/user-attachments/assets/8b6f72b7-6a76-49e1-9b82-6cfc6bccc8cf" />
+<img width="646" height="401" alt="AESD_Final_Project_Final_Diagram" src="https://github.com/user-attachments/assets/5b9b3e35-f891-4642-b80f-0a80c621c969" />
 
 The goal is to implement at least the commands listed above. We want to give the user the ability to read and write from arbitrary LBAs and namespaces, ideally without mounting the SSD as a filesystem. In addition to the basic commands, we want to implement a second suite of commands that allow us to test the performance of the drive/system in a manner similar to the existing flexible IO ([FIO](https://fio.readthedocs.io/en/latest/fio_doc.html)) tool.
 
@@ -65,7 +65,9 @@ The threaded command interpreter code will be hosted in a repository at [[Zane's
 The performance interface and code will be hosted in a repository at [[Likhita's Private Repo](https://github.com/LJ0704/aesd-final-project)]
 
 # Future Work
-The performance test can be enhanced by adding advanced metrics such as IOPS (Input/Output Operations Per Second), latency measurement (average, minimum, maximum and queue depth analysis. Additionally, features like histogram for latency distribution and error rate tracking would be more suitable for production grade SSD benchmarking tool.
+The performance test can be enhanced by adding advanced metrics such as IOPS (Input/Output Operations Per Second), latency measurement (average, minimum, maximum, and queue depth analysis. Additionally, features like histogram for latency distribution and error rate tracking would be more suitable for a production-grade SSD benchmarking tool.
+
+There is also more work to be done on the user-interface side. Our goal of having a highly concurrent socket server was not met due to time constraints. Additionally, some known bugs in our interface need more attention. Luckily, none of the known bugs can cause any damage, and will only fail, and no changes will be committed to the drive. 
 
 # Group Overview
 ## Team project members:
